@@ -7,7 +7,7 @@ set(srcs
 
 if (CONFIG_OVERRIDE_FLASH_PARTITION)
     list(APPEND srcs
-        vnd_flash.c
+        vendor_flash.c
         )
 endif()
 

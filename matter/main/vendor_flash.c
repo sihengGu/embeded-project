@@ -1,6 +1,6 @@
 /**
  *********************************************************************************
- * @file vnd_flash_new.c
+ * @file vendor_flash_new.c
  * @brief This file provides all the headers of Flash operation functions..
  *********************************************************************************
  *
@@ -34,7 +34,7 @@
 #endif
 #include <common/bk_kernel_err.h>
 #include <os/mem.h>
-#include <vnd_flash_partition.h>
+#include <vendor_flash_partition.h>
 
 /* Logic partition on flash devices */
 const bk_logic_partition_t bk_flash_partitions[BK_PARTITION_MAX_USER] = {
@@ -51,15 +51,7 @@ const bk_logic_partition_t bk_flash_partitions[BK_PARTITION_MAX_USER] = {
         .partition_owner = BK_FLASH_EMBEDDED,
         .partition_description = "application",
         .partition_start_addr = 0x11000,
-        .partition_length = 0x1cb000,
-        .partition_options = PAR_OPT_EXECUTE_EN | PAR_OPT_READ_EN | PAR_OPT_WRITE_DIS,
-    },
-    [BK_PARTITION_APPLICATION1_USER] = 
-    {
-        .partition_owner = BK_FLASH_EMBEDDED,
-        .partition_description = "application1",
-        .partition_start_addr = 0x1dc000,
-        .partition_length = 0x77000,
+        .partition_length = 0x242000,
         .partition_options = PAR_OPT_EXECUTE_EN | PAR_OPT_READ_EN | PAR_OPT_WRITE_DIS,
     },
     [BK_PARTITION_OTA_USER] = 
@@ -75,14 +67,14 @@ const bk_logic_partition_t bk_flash_partitions[BK_PARTITION_MAX_USER] = {
         .partition_owner = BK_FLASH_EMBEDDED,
         .partition_description = "usr_config",
         .partition_start_addr = 0x3da000,
-        .partition_length = 0x9000,
+        .partition_length = 0xf000,
         .partition_options = PAR_OPT_EXECUTE_DIS | PAR_OPT_READ_EN | PAR_OPT_WRITE_DIS,
     },
-    [BK_PARTITION_MATTER_FLASH] =
+    [BK_PARTITION_MATTER_USER] = 
     {
         .partition_owner = BK_FLASH_EMBEDDED,
         .partition_description = "matter",
-        .partition_start_addr = 0x3e3000,
+        .partition_start_addr = 0x3e9000,
         .partition_length = 0x15000,
         .partition_options = PAR_OPT_EXECUTE_DIS | PAR_OPT_READ_EN | PAR_OPT_WRITE_DIS,
     },

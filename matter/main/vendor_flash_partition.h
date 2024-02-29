@@ -1,6 +1,6 @@
 /**
  *********************************************************************************
- * @file vnd_flash_partition.h
+ * @file vendor_flash_partition.h
  * @brief This file provides all the headers of Flash operation functions..
  *********************************************************************************
  *
@@ -43,17 +43,14 @@ extern "C" {
 #ifdef BK_PARTITION_APPLICATION_TEMP
 #define BK_PARTITION_APPLICATION_USER BK_PARTITION_APPLICATION_TEMP
 #endif
-#ifdef BK_PARTITION_APPLICATION1_TEMP
-#define BK_PARTITION_APPLICATION1_USER BK_PARTITION_APPLICATION1_TEMP
-#endif
 #ifdef BK_PARTITION_OTA_TEMP
 #define BK_PARTITION_OTA_USER BK_PARTITION_OTA_TEMP
 #endif
 #ifdef BK_PARTITION_USR_CONFIG_TEMP
 #define BK_PARTITION_USR_CONFIG_USER BK_PARTITION_USR_CONFIG_TEMP
 #endif
-#ifdef BK_PARTITION_MATTER_FLASH_TEMP
-#define BK_PARTITION_MATTER_FLASH BK_PARTITION_MATTER_FLASH_TEMP
+#ifdef BK_PARTITION_MATTER_TEMP
+#define BK_PARTITION_MATTER_USER BK_PARTITION_MATTER_TEMP
 #endif
 #ifdef BK_PARTITION_RF_FIRMWARE_TEMP
 #define BK_PARTITION_RF_FIRMWARE_USER BK_PARTITION_RF_FIRMWARE_TEMP
@@ -71,14 +68,14 @@ typedef enum
 #ifndef BK_PARTITION_APPLICATION_USER
     BK_PARTITION_APPLICATION_USER,
 #endif
-#ifndef BK_PARTITION_APPLICATION1_USER
-    BK_PARTITION_APPLICATION1_USER,
-#endif
 #ifndef BK_PARTITION_OTA_USER
     BK_PARTITION_OTA_USER,
 #endif
 #ifndef BK_PARTITION_USR_CONFIG_USER
     BK_PARTITION_USR_CONFIG_USER,
+#endif
+#ifndef BK_PARTITION_MATTER_USER
+    BK_PARTITION_MATTER_USER,
 #endif
 #ifndef BK_PARTITION_RF_FIRMWARE_USER
     BK_PARTITION_RF_FIRMWARE_USER,
