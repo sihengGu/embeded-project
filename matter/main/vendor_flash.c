@@ -67,15 +67,23 @@ const bk_logic_partition_t bk_flash_partitions[BK_PARTITION_MAX_USER] = {
         .partition_owner = BK_FLASH_EMBEDDED,
         .partition_description = "usr_config",
         .partition_start_addr = 0x3da000,
-        .partition_length = 0xf000,
+        .partition_length = 0xe000,
         .partition_options = PAR_OPT_EXECUTE_DIS | PAR_OPT_READ_EN | PAR_OPT_WRITE_DIS,
     },
     [BK_PARTITION_MATTER_USER] = 
     {
         .partition_owner = BK_FLASH_EMBEDDED,
         .partition_description = "matter",
-        .partition_start_addr = 0x3e9000,
+        .partition_start_addr = 0x3e8000,
         .partition_length = 0x15000,
+        .partition_options = PAR_OPT_EXECUTE_DIS | PAR_OPT_READ_EN | PAR_OPT_WRITE_DIS,
+    },
+    [BK_PARTITION_MATTER_FACTORY_USER] = 
+    {
+        .partition_owner = BK_FLASH_EMBEDDED,
+        .partition_description = "matter_factory",
+        .partition_start_addr = 0x3fd000,
+        .partition_length = 0x1000,
         .partition_options = PAR_OPT_EXECUTE_DIS | PAR_OPT_READ_EN | PAR_OPT_WRITE_DIS,
     },
     [BK_PARTITION_RF_FIRMWARE_USER] = 

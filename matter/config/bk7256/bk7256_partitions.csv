@@ -4,7 +4,8 @@
 bootloader,,68K,code,TRUE,FALSE
 app,,2312K,code,TRUE,FALSE
 download,,1564K,data,TRUE,
-usr_config,,60K,data,TRUE,
+usr_config,,56K,data,TRUE,
 matter,,84K,data,TRUE,
+matter_factory,0x3D000,4K,data,TRUE,
 rf_firmware,0x3FE000,4K,data,TRUE,
 net_param,0x3FF000,4K,data,TRUE,
