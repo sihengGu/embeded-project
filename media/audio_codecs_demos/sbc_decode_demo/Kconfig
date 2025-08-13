@@ -1,0 +1,7 @@
+menu "Audio_codec::Sbc_decode_demo"
+	config SBC_DECODE_TEST
+		bool "Enable Sbc Decode Test"
+		default n
+		help
+			Enable sbc decode demo
+endmenu

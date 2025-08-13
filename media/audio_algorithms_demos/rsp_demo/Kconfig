@@ -1,0 +1,6 @@
+menu "Audio_algorithm::Rsp"
+	config RSP_TEST
+		depends on FATFS
+		bool "Enable Audio Resampling Test"
+		default n
+endmenu

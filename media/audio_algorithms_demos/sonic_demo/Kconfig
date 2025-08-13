@@ -1,0 +1,6 @@
+menu "Audio_algorithms::Sonic_demo"
+	config SONIC_TEST
+		depends on FATFS
+		bool "Enable Sonic Test"
+		default n
+endmenu

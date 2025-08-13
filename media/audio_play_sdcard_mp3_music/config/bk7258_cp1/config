@@ -1,0 +1,28 @@
+#
+# video hw config
+#
+CONFIG_YUV_BUF=y
+CONFIG_JPEGENC_HW=y
+CONFIG_H264=y
+CONFIG_LCD=y
+CONFIG_DMA2D=y
+CONFIG_JPEGDEC_HW=y
+CONFIG_LCD_HW_DECODE=y
+CONFIG_LCD_HW_PFC=y
+# end of video hw config
+
+#
+# lcd peripheral config
+#
+CONFIG_LCD_ST7701SN=y
+# end lcd peripheral config
+
+#
+# multimedia function config
+#
+CONFIG_MEDIA=y
+CONFIG_MEDIA_APP=n
+CONFIG_MEDIA_MAJOR=y
+# end multimedia function config
+
+CONFIG_OVERRIDE_FLASH_PARTITION=y

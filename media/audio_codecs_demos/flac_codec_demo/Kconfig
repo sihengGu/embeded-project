@@ -1,0 +1,6 @@
+menu "Audio_codec::Flac_codec_demo"
+	config FLAC_CODEC_TEST
+		depends on FATFS
+		bool "Enable Flac Codec Test"
+		default n
+endmenu

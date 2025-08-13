@@ -1,0 +1,6 @@
+menu "Audio_algorithm::Ns_demo"
+	config NS_TEST
+		depends on FATFS
+		bool "Enable Audio Ns Test"
+		default n
+endmenu

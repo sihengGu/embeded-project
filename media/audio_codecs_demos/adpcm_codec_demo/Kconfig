@@ -1,0 +1,5 @@
+menu "Audio_codec::Adpcm_codec_demo"
+	config ADPCM_CODEC_TEST
+		bool "Enable Adpcm Codec Test"
+		default n
+endmenu

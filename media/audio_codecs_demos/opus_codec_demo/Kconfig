@@ -1,0 +1,6 @@
+menu "Audio_codec::Opus_codec_demo"
+	config OPUS_CODEC_TEST
+		depends on FATFS
+		bool "Enable Opus Codec Test"
+		default n
+endmenu

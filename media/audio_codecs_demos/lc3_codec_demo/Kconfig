@@ -1,0 +1,6 @@
+menu "Audio_codec::Lc3_codec_demo"
+	config LC3_CODEC_TEST
+		depends on FATFS
+		bool "Enable lc3 Codec Test"
+		default n
+endmenu

@@ -1,0 +1,6 @@
+menu "Audio_algorithm::Agc"
+	config AGC_TEST
+		depends on FATFS
+		bool "Enable Agc test"
+		default n
+endmenu

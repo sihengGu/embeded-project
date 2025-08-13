@@ -1,0 +1,6 @@
+menu "Audio_codec::Mp3_decode_demo"
+	config MP3_DECODE_TEST
+		depends on FATFS
+		bool "Enable MP3 Decode Test"
+		default n
+endmenu

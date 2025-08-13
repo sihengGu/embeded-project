@@ -1,0 +1,5 @@
+menu "Audio_codec::G711_codec_demo"
+	config G711_CODEC_TEST
+		bool "Enable G711 Codec Test"
+		default n
+endmenu

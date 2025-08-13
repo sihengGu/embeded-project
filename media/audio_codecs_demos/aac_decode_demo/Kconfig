@@ -1,0 +1,6 @@
+menu "Audio_codec::AAC_decode_demo"
+	config AAC_DECODE_TEST
+		depends on FATFS
+		bool "Enable AAC Decode Test"
+		default n
+endmenu

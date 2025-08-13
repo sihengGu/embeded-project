@@ -1,0 +1,15 @@
+menu "Doorbell Main"
+
+    config FACIAL_RECOGN
+        bool "Facial recognition"
+        default n
+    
+    config FACIAL_ALERT
+        bool "Facial alert"
+        default n
+
+    config AIWA_SEPARATE_H264
+        bool "aiwa separate h264"
+        #depends on USB_UVC
+        default n
+endmenu

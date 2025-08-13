@@ -1,0 +1,8 @@
+menu "Audio_algorithm::Src_demo"
+	config SRC_TEST
+		depends on FATFS
+		bool "Enable Audio Src Test"
+		default n
+		help
+			Enable AUDIO Sample Rate Convertor Test
+endmenu

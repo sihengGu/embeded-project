@@ -1,0 +1,6 @@
+menu "Audio_algorithm::Aec_demo"
+	config AEC_TEST
+		depends on FATFS
+		bool "Enable Aec Test"
+		default n
+endmenu
